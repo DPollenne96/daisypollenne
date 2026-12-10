@@ -425,9 +425,9 @@
                     <div class="bio-box">
                         <h4>My research methods</h4>
                         <ul>
+                            <li>Quantitative: panel and survey data, causal inference</li>
+                            <li>Experimental: field and survey experiments</li>
                             <li>Qualitative: interviews, focus groups</li>
-                            <li>Quantitative: causal inference, panel data</li>
-                            <li>In progress: survey experiments</li>
                         </ul>
                     </div>
                 </div>
@@ -555,9 +555,9 @@
                 // Job Market Paper — visually distinguished, see nodeColor()
                 {
                     id: "jmp", label: "In the Firm or\nin the Workforce", type: "paper", r: 13, stage: "jmp",
-                    full: "In the Firm or in the Workforce? Flexible Work Arrangements as Organizational Accommodations and Inducements",
+                    full: "In the Firm or in the Workforce? Flexible Work Arrangements, Gender and Parental Inequalities in Employee Retention",
                     coauthors: "with Kaisa Snellman — Job Market Paper, in preparation for Organization Science",
-                    question: "Do flexible arrangements function as accommodations that keep women in the workforce, or as inducements that bind employees to their current employer?",
+                    question: "Does flexible work keep women in paid work, or mainly keep workers with their current employer?",
                     link: null
                 },
                 // Papers & chapters — colour signals stage, see STAGE_COLOR
@@ -569,24 +569,17 @@
                     link: SCHOLAR
                 },
                 {
-                    id: "psysafe", label: "Psych Safety in\nDivided Teams", type: "paper", r: 10, stage: "under_review",
-                    full: "Psychological Safety in Divided Teams",
-                    coauthors: "with Nicole Abi-Esber & Henrik Bresman - Under Review, Academy of Management Journal",
+                    id: "psysafe", label: "Safe Enough\nto Differ", type: "paper", r: 10, stage: "working_paper",
+                    full: "Safe Enough to Differ: Interpersonal Risk and the Value of Team Differences",
+                    coauthors: "with Nicole Abi-Esber & Henrik Bresman - Working Paper, in preparation for Academy of Management Journal",
                     question: "When does psychological safety matter most for team performance and inclusion?",
                     link: SCHOLAR
                 },
                 {
-                    id: "penalties", label: "Penalties &\nPremiums", type: "paper", r: 10, stage: "working_paper",
-                    full: "On Penalties and Premiums: The Impact of Childbirth on the Well-Being and Work of Parents",
-                    coauthors: "with Kourtney Koebel - Working Paper, in preparation for ILR Review",
+                    id: "penalties", label: "Penalties &\nPremiums", type: "paper", r: 10, stage: "under_review",
+                    full: "On Penalties and Premiums: The Impact of Childbirth on the Work and Well-Being of Parents",
+                    coauthors: "with Kourtney Koebel (equal authorship) - Under Review",
                     question: "Are the economic penalties of parenthood mirrored by well-being penalties?",
-                    link: SCHOLAR
-                },
-                {
-                    id: "flexitime", label: "Flexitime &\nWell-being", type: "paper", r: 10, stage: "early",
-                    full: "Flexitime Availability, Use, and Employee Well-being",
-                    coauthors: "Data Analysis",
-                    question: "Does flexibility need to be used to improve well-being, or does access alone suffice?",
                     link: SCHOLAR
                 },
                 {
@@ -597,17 +590,24 @@
                     link: null
                 },
                 {
-                    id: "zerohour", label: "Zero-Hour\nContracts", type: "paper", r: 10, stage: "early",
-                    full: "Zero-Hour Contracts",
-                    coauthors: "Data Analysis",
-                    question: "How do zero-hour contracts shape employment security and inequality?",
-                    link: null
-                },
-                {
                     id: "flexindex", label: "Flex\nIndex", type: "paper", r: 10, stage: "early",
                     full: "Flex Index: Company-Level Data on Flexible Arrangements and Policies",
                     coauthors: "with Aaron Aujla, Raj Choudhury & Marco Minervini - Data Construction",
                     question: "How do organizational structures and workforce composition shape the bundles of flexible work arrangements firms offer?",
+                    link: null
+                },
+                {
+                    id: "minwage", label: "Minimum Wages\n& Flexibility", type: "paper", r: 10, stage: "early",
+                    full: "Minimum Wages and Flexible Work Arrangements",
+                    coauthors: "Drafting stage",
+                    question: "How do minimum wage increases change the flexible work arrangements available to low-paid workers?",
+                    link: null
+                },
+                {
+                    id: "menstrual", label: "Supervisors as\nAllies or Barriers?", type: "paper", r: 10, stage: "early",
+                    full: "Supervisors as Allies or Barriers? Menstrual Health Programmes at Work",
+                    coauthors: "with Silvia Castro & K. Czura - Design Stage (field experiment)",
+                    question: "Are front-line supervisors a usable channel for workplace menstrual-health programmes?",
                     link: null
                 },
                 {
@@ -622,13 +622,6 @@
                     full: "Gender Bias in Flexible Work Attributions: A Conjoint and Survey Experiment",
                     coauthors: "with Kaisa Snellman - Pilot Experiment",
                     question: "Do managers use gender as a proxy for motivation when evaluating flexible workers?",
-                    link: SCHOLAR
-                },
-                {
-                    id: "maternity", label: "Family-Leave\nPenalties", type: "paper", r: 10, stage: "early",
-                    full: "Gender and Racial Inequalities in Family-Leave Penalties",
-                    coauthors: "with Pablo Leão & Kaisa Snellman - Data Analysis",
-                    question: "How do family-leave penalties vary by gender and race?",
                     link: SCHOLAR
                 },
                 // D.Phil. — published papers link to Scholar; Ch3 not separately published yet
@@ -676,12 +669,16 @@
                 { source: "pricetostay", target: "work" },
                 { source: "pricetostay", target: "inequality" },
                 { source: "pricetostay", target: "wellbeing" },
-                // Zero-hour contracts — precarious work, inequality
-                { source: "zerohour",   target: "work" },
-                { source: "zerohour",   target: "inequality" },
                 // Flex Index — firm-level data construction underlying the work stream
                 { source: "flexindex",  target: "work" },
                 { source: "flexindex",  target: "inequality" },
+                // Minimum wages — pay regulation and the arrangements low-paid workers get
+                { source: "minwage",    target: "work" },
+                { source: "minwage",    target: "inequality" },
+                // Menstrual health — supervisors, workplace health programmes
+                { source: "menstrual",  target: "work" },
+                { source: "menstrual",  target: "wellbeing" },
+                { source: "menstrual",  target: "inequality" },
                 // MCC — work context, well-being cost
                 { source: "mcc",        target: "work" },
                 { source: "mcc",        target: "wellbeing" },
@@ -692,18 +689,12 @@
                 { source: "penalties",  target: "work" },
                 { source: "penalties",  target: "wellbeing" },
                 { source: "penalties",  target: "inequality" },
-                // Flexitime — work arrangement, well-being effect
-                { source: "flexitime",  target: "work" },
-                { source: "flexitime",  target: "wellbeing" },
                 // FWA & wage gap — work policy, gender inequality
                 { source: "fwagap",     target: "work" },
                 { source: "fwagap",     target: "inequality" },
                 // Gender evaluations — workplace bias
                 { source: "gendereval", target: "work" },
                 { source: "gendereval", target: "inequality" },
-                // Maternity leave — employment policy, intersectional inequality
-                { source: "maternity",  target: "work" },
-                { source: "maternity",  target: "inequality" },
                 // Ch1 — refugee well-being; displacement as inequality
                 { source: "ch1",        target: "wellbeing" },
                 { source: "ch1",        target: "inequality" },
